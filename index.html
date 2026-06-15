@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Application</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="quiz-container">
+
+    <div id="quizBox">
+
+      <div class="title">
+        Quiz Application
+      </div>
+
+      <div class="question-box" id="question">
+        Question Comes Here
+      </div>
+
+      <div class="options" id="options">
+      </div>
+
+      <button class="next-btn" id="nextBtn">
+        Next
+      </button>
+
+    </div>
+
+    <div class="result-box" id="resultBox">
+
+      <h2 id="scoreText"></h2>
+
+      <button class="try-btn" onclick="restartQuiz()">
+        Try Again
+      </button>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

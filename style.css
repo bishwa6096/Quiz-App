@@ -1,0 +1,141 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#141e30,#243b55);
+}
+
+.quiz-container{
+  width:90%;
+  max-width:600px;
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.title{
+  text-align:center;
+  background:#4b7bec;
+  color:white;
+  padding:15px;
+  border-radius:12px;
+  font-size:32px;
+  margin-bottom:25px;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+
+.question-box{
+  background:#f1f2f6;
+  padding:20px;
+  border-radius:12px;
+  font-size:22px;
+  margin-bottom:20px;
+  font-weight:bold;
+}
+
+.options{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.option-btn{
+  padding:15px;
+  border:none;
+  border-radius:10px;
+  background:#dfe4ea;
+  cursor:pointer;
+  font-size:18px;
+  transition:0.3s;
+  text-align:left;
+}
+
+.option-btn:hover{
+  background:#ced6e0;
+  transform:scale(1.02);
+}
+
+.correct{
+  background:#2ed573 !important;
+  color:white;
+}
+
+.wrong{
+  background:#ff4757 !important;
+  color:white;
+}
+
+.next-btn{
+  margin-top:25px;
+  padding:12px 25px;
+  border:none;
+  border-radius:10px;
+  background:#1e90ff;
+  color:white;
+  font-size:18px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.next-btn:hover{
+  background:#3742fa;
+}
+
+.result-box{
+  text-align:center;
+  display:none;
+}
+
+.result-box h2{
+  font-size:35px;
+  margin-bottom:20px;
+  color:#2f3542;
+}
+
+.try-btn{
+  padding:15px 30px;
+  border:none;
+  border-radius:12px;
+  background:#2ed573;
+  color:white;
+  font-size:20px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.try-btn:hover{
+  background:#20bf6b;
+  transform:scale(1.05);
+}
+.option-label{
+  background:#dfe4ea;
+  padding:15px;
+  border-radius:10px;
+  font-size:18px;
+  cursor:pointer;
+  transition:0.3s;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:15px;
+}
+
+.option-label:hover{
+  background:#ced6e0;
+  transform:scale(1.02);
+}
+
+.option-label input{
+  transform:scale(1.3);
+  cursor:pointer;
+}
